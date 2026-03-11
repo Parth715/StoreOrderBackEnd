@@ -1,6 +1,6 @@
 ﻿namespace StoreOrderBackEnd
 {
-    public class Reciepts
+    public class Receipts
     {
         public int Id { get; set; }
         public DateTime Date { get; set; }
