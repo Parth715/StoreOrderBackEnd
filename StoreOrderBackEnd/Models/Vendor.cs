@@ -1,8 +1,8 @@
-﻿namespace StoreOrderBackEnd
+﻿namespace StoreOrderBackEnd.Models
 {
     public enum VendorType
     {
-        Heidleberg,
+        Heidelberg,
         Stagnaro,
         Coke,
         Pepsi

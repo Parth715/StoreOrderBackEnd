@@ -1,5 +1,5 @@
 using Microsoft.EntityFrameworkCore;
-using StoreOrderBackEnd;
+using StoreOrderBackEnd.Models;
 
 var builder = WebApplication.CreateBuilder(args);
 
